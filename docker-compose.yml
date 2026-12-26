@@ -1,0 +1,40 @@
+# Database only (for development):   docker compose up -d db
+# The whole app:                     docker compose --profile full up -d --build   → http://localhost:8080
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: navisense
+      POSTGRES_PASSWORD: navisense
+      POSTGRES_DB: navisense
+    ports: ["127.0.0.1:5433:5432"]
+    volumes:
+      - db_data:/var/lib/postgresql/data
+      - ./deployment/create-test-db.sql:/docker-entrypoint-initdb.d/20-test-db.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U navisense -d navisense"]
+      interval: 5s
+      retries: 20
+
+  backend:
+    profiles: [full]
+    build: { context: ., dockerfile: deployment/backend.Dockerfile }
+    env_file: [{ path: .env, required: false }]
+    environment:
+      DATABASE_URL: postgresql://navisense:navisense@db:5432/navisense
+      FRONTEND_URL: http://localhost:8080
+      CORS_ORIGINS: http://localhost:8080
+    depends_on: { db: { condition: service_healthy } }
+    volumes: [uploads:/app/backend/uploads]
+    restart: unless-stopped
+
+  frontend:
+    profiles: [full]
+    build: { context: ., dockerfile: deployment/frontend.Dockerfile }
+    ports: ["8080:80"]
+    depends_on: [backend]
+    restart: unless-stopped
+
+volumes:
+  db_data:
+  uploads:

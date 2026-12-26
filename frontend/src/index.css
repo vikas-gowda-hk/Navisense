@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-night: #0a1730;
+  --color-panel: #0f2040;
+  --color-raised: #162b52;
+  --color-line: #264270;
+  --color-ink: #eaf1fb;
+  --color-soft: #a3b6d4;
+  --color-sign: #1f6feb;
+  --color-signlight: #7db0ff;
+  --color-safe: #3cc783;
+  --color-caution: #f5b13d;
+  --color-danger: #f5696d;
+  --font-sans: "Overpass", "Noto Sans Kannada", system-ui, sans-serif;
+}
+
+:root { color-scheme: dark; }
+html, body, #root { height: 100%; }
+body { @apply bg-night text-ink font-sans antialiased; font-size: 16px; line-height: 1.5; }
+html[lang="kn"] body { line-height: 1.65; }
+h1, h2, h3 { text-wrap: balance; line-height: 1.25; font-weight: 700; }
+button, [role="button"], summary, select { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--color-signlight); outline-offset: 2px; border-radius: 4px; }
+select option { background: var(--color-panel); }
+
+@layer components {
+  .input { @apply w-full min-h-11 rounded-md border border-line bg-night px-3 py-2 text-ink placeholder:text-soft/70; }
+  .input[aria-invalid="true"] { @apply border-danger; }
+  .btn, .btn-main, .btn-quiet, .btn-danger { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-md px-4 py-2 font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-55; }
+  .btn-main { @apply bg-sign text-white hover:bg-[#3b82f0]; }
+  .btn-quiet { @apply border border-line bg-raised text-ink hover:border-signlight; }
+  .btn-danger { @apply bg-[#c9343b] text-white hover:bg-[#da464d]; }
+  .link { @apply text-signlight underline decoration-1 underline-offset-3 hover:text-white; }
+  .panel { @apply rounded-lg border border-line bg-panel; }
+  .page { @apply mx-auto w-full max-w-6xl px-4 py-5 sm:px-6; }
+}
+
+/* ---- map ---- */
+.leaflet-container { background: #0c1b38 !important; font-family: var(--font-sans) !important; }
+.map-dark .leaflet-tile-pane { filter: invert(1) hue-rotate(185deg) brightness(0.85) contrast(0.88) saturate(0.55); }
+.leaflet-control-attribution { background: rgb(10 23 48 / 0.8) !important; color: var(--color-soft) !important; }
+.leaflet-control-attribution a { color: var(--color-signlight) !important; }
+.leaflet-bar a { background: var(--color-panel) !important; color: var(--color-ink) !important; border-color: var(--color-line) !important; width: 36px !important; height: 36px !important; line-height: 34px !important; }
+.leaflet-popup-content-wrapper, .leaflet-popup-tip { background: var(--color-panel) !important; color: var(--color-ink) !important; border: 1px solid var(--color-line); }
+.leaflet-popup-content { font-size: 14px; line-height: 1.5; margin: 12px 14px; }
+.leaflet-popup-content p { margin: 4px 0 !important; }
+.place-label { background: none !important; border: 0 !important; box-shadow: none !important; color: var(--color-ink) !important; font: 600 13px var(--font-sans); text-shadow: 0 0 4px var(--color-night), 0 0 4px var(--color-night), 0 0 4px var(--color-night); padding: 0 !important; }
+.place-label::before { display: none; }
+.pin { display: grid; place-items: center; border-radius: 999px; border: 2px solid #fff; box-shadow: 0 1px 6px rgb(0 0 0 / 0.5); }
+/* vehicles glide between one-second updates */
+.vehicle-pin { transition: transform 1s linear; }
+.leaflet-zoom-anim .vehicle-pin, .leaflet-dragging .vehicle-pin { transition: none; }
+.pulse::after { content: ""; position: absolute; inset: -7px; border-radius: 999px; border: 3px solid currentColor; animation: pulse 1.4s ease-out infinite; }
+@keyframes pulse { from { transform: scale(0.7); opacity: 1; } to { transform: scale(1.5); opacity: 0; } }
+
+.recharts-text, .recharts-text tspan { fill: var(--color-soft) !important; font-size: 12px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

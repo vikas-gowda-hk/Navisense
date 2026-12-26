@@ -1,0 +1,16 @@
+{
+  "data": "synthetic",
+  "rows": 12000,
+  "trained_at": "2026-12-23T06:29:21+00:00",
+  "sklearn": "1.10.0",
+  "saved_model": "gradient boosting, 20/50/80% quantiles",
+  "mean_absolute_error_min": {
+    "queue_formula": 25.2,
+    "random_forest": 19.7,
+    "gradient_boosting_median": 18.3
+  },
+  "range_target": 0.6,
+  "range_margin_min": 0.2,
+  "range_coverage": 0.578,
+  "warning": "Scores describe synthetic test data only. They say nothing about accuracy on real roads."
+}

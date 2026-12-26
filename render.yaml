@@ -1,0 +1,14 @@
+# Render "Blueprint": one free web service. The database comes from Neon (see docs/deployment.md).
+services:
+  - type: web
+    name: navisense
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - { key: ENVIRONMENT, value: production }
+      - { key: DEMO_MODE, value: "true" }
+      - { key: SECRET_KEY, generateValue: true }
+      - { key: DATABASE_URL, sync: false }
+      - { key: FRONTEND_URL, sync: false }

@@ -1,0 +1,23 @@
+[
+ {"road":"blr-mys-expressway","code":"expressway_2w","vehicles":["motorcycle"],"effect":"closed",
+  "text_en":"Two-wheelers are not allowed on the expressway main carriageway. Use the service road.","text_kn":"ಎಕ್ಸ್‌ಪ್ರೆಸ್‌ವೇ ಮುಖ್ಯ ಮಾರ್ಗದಲ್ಲಿ ದ್ವಿಚಕ್ರ ವಾಹನಗಳಿಗೆ ಅವಕಾಶವಿಲ್ಲ. ಸರ್ವಿಸ್ ರಸ್ತೆ ಬಳಸಿ.",
+  "source_name":"NHAI notification, reported by Deccan Herald","source_url":"https://www.deccanherald.com/india/karnataka/bengaluru/vehicles-speeding-at-160-kmph-caused-75-of-accidents-on-expressway-centre-1243267.html","source_date":"2023-07-26","verification":"press_report"},
+ {"roads":["gpt-moolehole","gpt-bandipur","bandipur-tpk"],"code":"bandipur_night","vehicles":["car","bus","truck"],"effect":"closed","start":"21:00","end":"06:00",
+  "text_en":"Closed to regular traffic from 9 pm to 6 am inside Bandipur Tiger Reserve.","text_kn":"ಬಂಡೀಪುರ ಹುಲಿ ಸಂರಕ್ಷಿತ ಪ್ರದೇಶದೊಳಗೆ ರಾತ್ರಿ 9 ರಿಂದ ಬೆಳಿಗ್ಗೆ 6 ರವರೆಗೆ ಸಾಮಾನ್ಯ ವಾಹನಗಳಿಗೆ ರಸ್ತೆ ಮುಚ್ಚಿರುತ್ತದೆ.",
+  "source_name":"Star of Mysore","source_url":"https://starofmysore.com/?p=453761","source_date":"2025-05-03","verification":"press_report"},
+ {"roads":["gpt-moolehole","gpt-bandipur","bandipur-tpk"],"code":"bandipur_night_2w","vehicles":["motorcycle"],"effect":"closed","start":"18:00","end":"06:00",
+  "text_en":"Two-wheelers are reported to be stopped from 6 pm to 6 am inside Bandipur Tiger Reserve. Confirm at the check post.","text_kn":"ಬಂಡೀಪುರದೊಳಗೆ ದ್ವಿಚಕ್ರ ವಾಹನಗಳನ್ನು ಸಂಜೆ 6 ರಿಂದ ಬೆಳಿಗ್ಗೆ 6 ರವರೆಗೆ ತಡೆಯಲಾಗುತ್ತದೆ ಎಂದು ವರದಿಯಾಗಿದೆ. ಚೆಕ್‌ಪೋಸ್ಟ್‌ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+  "source_name":"India Legal","source_url":"https://indialegallive.com/commercial-news/states-news/the-long-and-winding-road/","source_date":null,"verification":"needs_confirmation"},
+ {"road":"hdk-bavali","code":"nagarahole_night","vehicles":["motorcycle","car","bus","truck"],"effect":"closed","start":"18:00","end":"06:00",
+  "text_en":"The Mysuru–Mananthavady road is closed from 6 pm to 6 am inside Nagarahole.","text_kn":"ನಾಗರಹೊಳೆಯೊಳಗೆ ಮೈಸೂರು–ಮಾನಂತವಾಡಿ ರಸ್ತೆ ಸಂಜೆ 6 ರಿಂದ ಬೆಳಿಗ್ಗೆ 6 ರವರೆಗೆ ಮುಚ್ಚಿರುತ್ತದೆ.",
+  "source_name":"Court judgment on SH-17D","source_url":"https://www.courtkutchehry.com/Judgement/Search/t/592108-mr-pk-fravesh-and-others","source_date":null,"verification":"needs_confirmation"},
+ {"roads":["hunsur-kutta","hunsur-gkp"],"code":"nagarahole_internal_night","vehicles":["motorcycle","car","bus","truck"],"effect":"restricted","start":"18:00","end":"06:00",
+  "text_en":"Night traffic is restricted in Nagarahole from 6 pm to 6 am. Check with the forest gate before you travel.","text_kn":"ನಾಗರಹೊಳೆಯಲ್ಲಿ ಸಂಜೆ 6 ರಿಂದ ಬೆಳಿಗ್ಗೆ 6 ರವರೆಗೆ ರಾತ್ರಿ ಸಂಚಾರ ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ. ಹೊರಡುವ ಮೊದಲು ಅರಣ್ಯ ಗೇಟ್‌ನಲ್ಲಿ ವಿಚಾರಿಸಿ.",
+  "source_name":"Star of Mysore","source_url":"https://starofmysore.com/?p=187839","source_date":null,"verification":"needs_confirmation"},
+ {"road":"agumbe-ghat","code":"agumbe_monsoon","vehicles":["truck"],"effect":"closed","months":[6,7,8,9],
+  "text_en":"Heavy vehicles are banned on Agumbe Ghat during the monsoon (15 June to 30 September in 2026).","text_kn":"ಮಳೆಗಾಲದಲ್ಲಿ ಆಗುಂಬೆ ಘಾಟ್‌ನಲ್ಲಿ ಭಾರೀ ವಾಹನಗಳಿಗೆ ನಿಷೇಧವಿದೆ (2026ರಲ್ಲಿ ಜೂನ್ 15 ರಿಂದ ಸೆಪ್ಟೆಂಬರ್ 30).",
+  "source_name":"Daijiworld / The Hans India","source_url":"https://daijiworld.com/news/newsDisplay?newsID=1318273","source_date":"2026-06-26","verification":"press_report"},
+ {"road":"charmadi-ghat","code":"charmadi_heavy","vehicles":["truck"],"effect":"closed",
+  "text_en":"Heavy vehicles were reported as banned on Charmadi Ghat in 2021. Confirm the current order before you travel.","text_kn":"2021ರಲ್ಲಿ ಚಾರ್ಮಾಡಿ ಘಾಟ್‌ನಲ್ಲಿ ಭಾರೀ ವಾಹನಗಳಿಗೆ ನಿಷೇಧ ವರದಿಯಾಗಿತ್ತು. ಹೊರಡುವ ಮೊದಲು ಈಗಿನ ಆದೇಶ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+  "source_name":"Deccan Herald","source_url":"https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fcharmadi-ghat-light-vehicle-ban-at-night-lifted-1019289.html","source_date":"2021-08-13","verification":"needs_confirmation"}
+]
